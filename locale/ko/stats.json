@@ -131,6 +131,7 @@
   "loadOlder.done": "기록의 처음에 도달했습니다",
   "loadOlder.failed": "불러오지 못했습니다. 다시 시도하세요.",
   "loadOlder.loading": "이전 턴 불러오는 중…",
+  "options.toggle": "표시 옵션",
   "partial": "도구 호출 {count}개에 아직 결과가 없습니다. 표시된 시간은 현재까지 확인된 최소 시간입니다.",
   "state.aborted": "답변 미확정",
   "state.aborted.title": "답변이 확정되기 전에 단계가 끝났습니다. 보통 취소되거나 실패한 경우입니다.",

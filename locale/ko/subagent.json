@@ -19,6 +19,8 @@
   "duration.seconds": "{seconds}초",
   "duration.years": "약 {years}년",
   "duration.yearsMonths": "약 {years}년 {months}개월",
+  "hover.from": "출처 {path}",
+  "hover.name": "이름 {name}",
   "load.error": "서브에이전트를 불러오지 못했습니다",
   "load.idle": "서브에이전트를 불러오지 않음",
   "loading.label": "서브에이전트 불러오는 중…",

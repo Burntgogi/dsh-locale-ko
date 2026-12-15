@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="#지원-버전"><img src="https://img.shields.io/badge/DSH-verified%200.2.2--rc.5-1f6feb" alt="확인한 버전: DSH 0.2.2-rc.5"></a>
-  <a href="#번역-범위"><img src="https://img.shields.io/badge/UI-4%2C260%20keys-2da44e" alt="UI 사전: 4,260개 키"></a>
+  <a href="#번역-범위"><img src="https://img.shields.io/badge/UI-4%2C429%20keys-2da44e" alt="UI 사전: 4,429개 키"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="라이선스: MIT"></a>
 </p>
 
@@ -29,6 +29,10 @@
 </p>
 
 ## 설치
+
+**DSH 0.3.0-rc.2**에서는 한국어 팩 0.7.4의 사전만 사용하세요. 웹판은 `dsh plugin --profile web add github:Burntgogi/dsh-locale-ko#main`으로 설치합니다. Windows 앱에서는 아래 설치 절차의 패키지 주소를 `github:Burntgogi/dsh-locale-ko#main`으로 바꾸세요. main은 개발 중인 버전입니다. 이전 버전용 표시 패치는 실행하지 마세요.
+
+채팅, 세션 패널, 재시작 후 세션 복구, 소리 내어 읽기 등 169개 문구를 추가했습니다. 일부 새 기능과 앱 메뉴는 영어로 표시될 수 있습니다.
 
 DSH 0.2.2-rc.5에서는 한국어 팩 `v0.7.3`을 사용하세요. 웹판과 Windows 앱은 각각의 프로필에 설치하므로 둘 다 사용한다면 아래 두 절차를 각각 진행하세요. [v0.7.3 릴리스](https://github.com/Burntgogi/dsh-locale-ko/releases/tag/v0.7.3)
 
@@ -58,7 +62,7 @@ dsh plugin --profile web add github:Burntgogi/dsh-locale-ko#v0.7.3
 
 플러그인만 설치하면 화면 문구가 번역됩니다. 공식 플러그인 이름과 앱 메뉴는 하네스 파일 안에 있어서 [표시 패치](#표시-패치)를 적용해야 바뀝니다.
 
-| 설치 방법 | 화면 문구 4,260개 | 공식 플러그인 이름·설명 | 메뉴·트레이·종료 안내 |
+| 설치 방법 | 화면 문구 4,429개 | 공식 플러그인 이름·설명 | 메뉴·트레이·종료 안내 |
 | --- | --- | --- | --- |
 | 플러그인만 | 한국어 | 영어 | 영어 |
 | 플러그인 + 웹판 패치 | 한국어 | 한국어 | 해당 없음 |
@@ -104,7 +108,7 @@ Copy-Item $output "$res\app.asar" -Force
 
 ### 지원 버전
 
-DSH 0.2.2-rc.5 이상에 설치됩니다. 확인한 버전은 0.2.2-rc.5입니다. 이후 버전은 이 문서에 적히기 전까지 확인되지 않았으며, 일부 문구가 영어로 나오거나 동작하지 않을 수 있습니다.
+DSH 0.2.2-rc.5 이상에 설치됩니다. 0.3.0-rc.2 Windows 배포본에서 새 문구와 치환 변수를 대조했습니다. 아래의 전체 대조 기록과 표시 패치 검증 범위는 0.2.2-rc.5 기준입니다.
 
 표시 패치는 0.2.2-rc.5에서만 실행됩니다. 다른 버전에서는 오류를 내고 멈춥니다. 0.2.2-rc.1에는 [v0.7.1](https://github.com/Burntgogi/dsh-locale-ko/tree/v0.7.1)을 쓰세요.
 
