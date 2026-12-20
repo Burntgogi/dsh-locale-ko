@@ -20,7 +20,7 @@
 <p align="center">
   <a href="#지원-버전"><img src="https://img.shields.io/badge/DSH-verified%200.2.2--rc.5-1f6feb" alt="확인한 버전: DSH 0.2.2-rc.5"></a>
   <a href="#번역-범위"><img src="https://img.shields.io/badge/UI-4%2C429%20keys-2da44e" alt="UI 사전: 4,429개 키"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="라이선스: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-lightgrey" alt="라이선스: MITNC-1.0"></a>
 </p>
 
 <p align="center">
@@ -148,6 +148,6 @@ Windows 11, Node.js 24, 공식 npm 패키지 0.2.2-rc.1에서 태그를 지정�
 
 ## 라이선스
 
-[MIT 라이선스](LICENSE) · Copyright (c) 2026 Burntgogi
+[MITNC-1.0 라이선스](LICENSE) · Copyright (c) 2026 Burntgogi
 
 dsh-locale-pack의 저작권 고지는 [LICENSE](LICENSE)에, DeepSeek Harness의 MIT 고지와 안내 그림에 쓴 Noto 글꼴의 OFL 고지는 [NOTICE.md](NOTICE.md)에 있습니다. DeepSeek과 DeepSeek Harness는 DeepSeek의 상표입니다.

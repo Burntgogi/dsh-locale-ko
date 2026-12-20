@@ -24,7 +24,7 @@
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.1.0"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "https://github.com/Burntgogi/dsh-locale-ko.git"
